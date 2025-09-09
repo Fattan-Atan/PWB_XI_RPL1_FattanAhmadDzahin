@@ -1,0 +1,22 @@
+
+
+ body{
+    text-align: center;
+    margin: 30px;
+    padding: 30px 20px;
+    border-radius: 15px;
+background-color: cadetblue;
+display: flexbox;
+align-items: center;
+ }
+ div{
+    background-color: rgb(10, 69, 89);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    max-width: 800px;
+   margin: auto;
+background-color: darkgrey;
+padding: 25px;border-radius: 10px;
+box-shadow: 0 4px 12px;
+border: 50cap;
+ }
+ 

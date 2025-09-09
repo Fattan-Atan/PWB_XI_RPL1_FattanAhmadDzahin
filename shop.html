@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latihan DOM</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+  <script defer src="https://use.fontawesome.com/releases/v5.8.1/js/all.js"></script>
+  <style>
+    .card {
+      height: 100%;
+    }
+    .card-img-top {
+      height: 250px;
+      object-fit: cover;
+    }
+    .card-body {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="navbar navbar-light bg-light">
+      <a class="navbar-brand">Mini Ecommerce</a>
+      <form class="form-inline" id="formItem">
+        <input class="form-control mr-sm-2" type="search" placeholder="Search" id="keyword">
+        <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+      </form>
+      <button class="btn btn-primary" id="cart"><i class="fas fa-shopping-cart"></i>(0)</button>
+    </nav>
+
+    <!-- Produk -->
+    <div class="row mt-3">
+
+      <!-- 1 -->
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://down-id.img.susercontent.com/file/id-11134207-7r98r-lli2z9o80emq65" class="card-img-top" alt="Sweatpants">
+          <div class="card-body">
+            <h5 class="card-title">Celana  Sweatpants</h5>
+            <p class="card-text">Celana nyaman sehari-hari.</p>
+            <p class="card-text">Rp 110.000</p>
+            <a href="#" class="btn btn-primary mt-auto">Tambahkan ke keranjang</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://assets.adidas.com/images/w_1880,f_auto,q_auto/9e82c13c984a4e978f17af080119c2be_9366/IC3068_01_laydown.jpg" class="card-img-top" alt="Track Top">
+          <div class="card-body">
+            <h5 class="card-title">Adidas Track Top</h5>
+            <p class="card-text">Jaket sporty dengan desain premium, cocok untuk gaya kasual sehari-hari.</p>
+            <p class="card-text">Rp 1.200.000</p>
+            <a href="#" class="btn btn-primary mt-auto">Tambahkan ke keranjang</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://thvnext.bing.com/th/id/OIP.Qm6YLdN5Jmlj9_m9xN7LBAHaHa?o=7&cb=ucfimgc2rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Spezial">
+          <div class="card-body">
+            <h5 class="card-title">Adidas Spezial</h5>
+            <p class="card-text">“Adidas Spezial, sepatu klasik dengan sentuhan retro yang selalu stylish.”.</p>
+            <p class="card-text">Rp 1.750.000</p>
+            <a href="#" class="btn btn-primary mt-auto">Tambahkan ke keranjang</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://images.stockx.com/images/Nike-Tech-Fleece-Full-Zip-Hoodie-Grey-Product.jpg?fit=fill&bg=FFFFFF&w=1200&h=857&fm=webp&auto=compress&dpr=2&trim=color&updated_at=1658250479&q=75" class="card-img-top" alt="Nike">
+          <div class="card-body">
+            <h5 class="card-title">Nike Tech</h5>
+            <p class="card-text">Jaket modern yang ringan tapi tetap hangat.</p>
+            <p class="card-text">Rp 2.100.000</p>
+            <a href="#" class="btn btn-primary mt-auto">Tambahkan ke keranjang</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://thvnext.bing.com/th/id/OIP.Uq01FtdLI2hruosx3ruM8AHaHa?w=179&h=180&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" class="card-img-top" alt="Daster">
+          <div class="card-body">
+            <h5 class="card-title">Daster</h5>
+            <p class="card-text">Daster baru ringan dan lembut.</p>
+            <p class="card-text">Rp 130.000</p>
+            <a href="#" class="btn btn-primary mt-auto">Tambahkan ke keranjang</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://th.bing.com/th/id/R.3d39260cbdf6c75cfe36641a732d9108?rik=ccSDplaey7jQ%2bw&riu=http%3a%2f%2flimitededt.com%2fcdn%2fshop%2ffiles%2f5_5876ca18-da74-46ce-b44b-e7276a41863e_grande.jpg%3fv%3d1709167937&ehk=fubpqVXs3TNXJw1kLbQPA1UiKihG6cDadTKjekGt9iI%3d&risl=&pid=ImgRaw&r=0" class="card-img-top" alt="Puma">
+          <div class="card-body">
+            <h5 class="card-title">Puma Palermo</h5>
+            <p class="card-text">Sepatu klasik 80-an yang kembali jadi icon streetwear.</p>
+            <p class="card-text">Rp 1.400.000</p>
+            <a href="#" class="btn btn-primary mt-auto">Tambahkan ke keranjang</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://thvnext.bing.com/th/id/OIP.k72-kDZeMQmAHJJpBfjuRQHaHa?w=163&h=180&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" class="card-img-top" alt="Sendal">
+          <div class="card-body">
+            <h5 class="card-title">Crocs White</h5>
+            <p class="card-text">Sendal kece yang nyaman.</p>
+            <p class="card-text">Rp 1.100.000</p>
+            <a href="#" class="btn btn-primary mt-auto">Tambahkan ke keranjang</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://thvnext.bing.com/th/id/OIP.muM3lyNF2vObnlAQZDhoKQHaJP?w=148&h=184&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" class="card-img-top" alt="Iphone">
+         <div class="card-body">
+            <h5 class="card-title">Iphone 13</h5>
+            <p class="card-text">Iphone terbaru dengan kamera yang lebih jernih.</p>
+            <p class="card-text">Rp 15.00.000</p>
+            <a href="#" class="btn btn-primary mt-auto">Tambahkan ke keranjang</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://thvnext.bing.com/th/id/OIP.GdushD0mDogBK-FT-AjGpgHaHa?w=179&h=180&c=7&r=0&o=7&cb=ucfimgc2&dpr=1.3&pid=1.7&rm=3" class="card-img-top" alt="Jam">
+          <div class="card-body">
+            <h5 class="card-title">Jam tangan</h5>
+            <p class="card-text">Jam tangan rolex yang menambah aura</p>
+            <p class="card-text">Rp 25.000.00</p>
+            <a href="#" class="btn btn-primary mt-auto">Tambahkan ke keranjang</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+</body>
+</html>

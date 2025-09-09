@@ -1,0 +1,30 @@
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+background-color: #f4f6f4;
+margin: 0;
+padding: 20px;
+background-color: rgba(15, 156, 216, 0.371); 
+}
+h1{
+  text-align: center;
+}
+
+
+div {
+   max-width: 800px;
+   margin: auto;
+background: #fff;
+padding: 25px;border-radius: 10px;
+box-shadow: 0 4px 12px;
+}
+h1{
+    font-style: italic;
+    font-size: xx-large;
+    color: black;
+    font-variant: initial;
+}
+p{
+    font-style: oblique;
+    font-size: x-large;
+}
